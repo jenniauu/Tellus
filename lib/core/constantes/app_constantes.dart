@@ -11,7 +11,7 @@ class AppConstante {
     'Tomate', 'Cebola', 'Milho', 'Soja', 'Batata'
   ];
 
-  // Dados ideais por cultura (baseado nos PDFs)
+  // Dados ideais por cultura 
   static final Map<String, Map<String, dynamic>> ideaisPorCultura = {
     'Tomate': {'N': [40, 80], 'P': [40, 80], 'K': [150, 300], 'pH': [6.0, 6.5], 'salinidade': [960, 1600]},
     'Cebola': {'N': [20, 40], 'P': [25, 50], 'K': [100, 180], 'pH': [6.0, 6.5], 'salinidade': [500, 770]},

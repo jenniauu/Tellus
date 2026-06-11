@@ -25,7 +25,6 @@ class _AnaliseScreenState extends State<AnaliseScreen> {
   String? tipoAnalise = 'pontual';
   String? frequencia;
 
-  // Dados vindos do sensor (Bluetooth ou manual)
   Map<String, dynamic>? sensorData;
   bool isConnecting = false;
   bool isConnected = false;
@@ -35,7 +34,6 @@ class _AnaliseScreenState extends State<AnaliseScreen> {
 
   final List<String> culturas = AppConstante.culturas;
 
-  // Controladores para o formulário manual
   final TextEditingController _nController = TextEditingController();
   final TextEditingController _pController = TextEditingController();
   final TextEditingController _kController = TextEditingController();
@@ -97,11 +95,9 @@ class _AnaliseScreenState extends State<AnaliseScreen> {
             ),
             const SizedBox(height: 20),
 
-            // === DUAS OPÇÕES DE ENTRADA DE DADOS ===
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
-                // Botão Bluetooth (azul)
                 Column(
                   children: [
                     FloatingActionButton(
@@ -116,7 +112,6 @@ class _AnaliseScreenState extends State<AnaliseScreen> {
                     const Text('Bluetooth', style: TextStyle(fontSize: 12)),
                   ],
                 ),
-                // Opção Manual (laranja)
                 Column(
                   children: [
                     FloatingActionButton(
@@ -133,7 +128,6 @@ class _AnaliseScreenState extends State<AnaliseScreen> {
             ),
             const SizedBox(height: 25),
 
-            // Botões Novo Solo e Solo Antigo
             Row(
               children: [
                 _buildOptionButton(
@@ -280,7 +274,6 @@ class _AnaliseScreenState extends State<AnaliseScreen> {
       if (!mounted) return;
       setState(() => isConnected = true);
 
-      // 🔥 Escuta as notificações do ESP32 (dados chegam a cada 3s)
       _bleStreamSubscription = bluetooth.listenToSensorData().listen((dados) {
         if (mounted) {
           setState(() {

@@ -21,7 +21,7 @@ class _HistoricoScreenState extends State<HistoricoScreen> {
   @override
   void initState() {
     super.initState();
-    initializeDateFormatting('pt_BR'); // Configura data em português
+    initializeDateFormatting('pt_BR'); 
   }
 
   List<AnaliseModel> get analisesFiltradas {
@@ -39,7 +39,7 @@ class _HistoricoScreenState extends State<HistoricoScreen> {
 
       return matchesSearch && matchesFilter;
     }).toList()
-      ..sort((a, b) => b.data.compareTo(a.data)); // Mais recente primeiro
+      ..sort((a, b) => b.data.compareTo(a.data)); 
   }
 
   @override
@@ -76,7 +76,6 @@ class _HistoricoScreenState extends State<HistoricoScreen> {
                   fontWeight: FontWeight.bold,
                   color: Color(0xFF222A44))),
 
-          // Barra de Pesquisa + Filtro
           Padding(
             padding: const EdgeInsets.all(16),
             child: Row(
@@ -174,12 +173,10 @@ class _HistoricoScreenState extends State<HistoricoScreen> {
             const Text('Fert.', style: TextStyle(fontSize: 12)),
           ],
         ),
-        // Procure pelo onTap dentro do ListView do seu histórico
         onTap: () {
           Navigator.push(
             context,
             MaterialPageRoute(
-              // 🌟 CORREÇÃO: Alinhado com o novo construtor estruturado
               builder: (_) => ResultadoScreen(analise: analise),
             ),
           );

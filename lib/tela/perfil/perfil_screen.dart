@@ -48,7 +48,6 @@ class _PerfilScreenState extends State<PerfilScreen> {
           children: [
             const SizedBox(height: 20),
 
-            // Foto de Perfil
             GestureDetector(
               onTap: () {
                 ScaffoldMessenger.of(context).showSnackBar(
@@ -74,7 +73,6 @@ class _PerfilScreenState extends State<PerfilScreen> {
             _buildSectionCard(
               icon: Icons.analytics,
               title: 'Minhas Análises',
-              // Substitua a variável por um texto estático temporário
               subtitle: 'Visualizar análises realizadas',
               onTap: () =>
                   Navigator.pushReplacementNamed(context, '/historico'),

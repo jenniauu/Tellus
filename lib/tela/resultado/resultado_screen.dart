@@ -120,7 +120,6 @@ class ResultadoScreen extends StatelessWidget {
         currentIndex: 1,
         onTap: (index) {
           if (index == 0) {
-            // Corrige navegação para Home
             Navigator.popUntil(context, (route) => route.isFirst);
             Navigator.pushReplacementNamed(context, '/home');
           } else if (index == 2) {
@@ -219,7 +218,7 @@ class ResultadoScreen extends StatelessWidget {
     );
   }
 
-  // Grid de parâmetros (igual ao anterior)
+  // Grid de parâmetros 
   Widget _buildParametrosGrid(Map<String, dynamic> dados) {
     final parametros = [
       {'nome': 'Umidade', 'valor': dados['H'] ?? 0.0, 'unidade': '%'},

@@ -19,7 +19,6 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // === CABEÇALHO PADRÃO (igual das outras telas) ===
       appBar: AppBar(
         backgroundColor: Colors.transparent,
         elevation: 0,
@@ -165,7 +164,6 @@ class _HomeScreenState extends State<HomeScreen> {
           Navigator.push(
             context,
             MaterialPageRoute(
-              // 🌟 CORREÇÃO: Passa o objeto completo 'analise' para a tela de resultados
               builder: (_) => ResultadoScreen(analise: analise),
             ),
           );
