@@ -1,17 +1,23 @@
-# flutter_tellus
+Instalação:
 
-A new Flutter project.
+Para instalar o app Tellus, recomenda-se que acesse o seguinte site:
+https://tellusappdownload.streamlit.app/
 
-## Getting Started
+É possível emular ou instalar o app através dos códigos disponíveis no repositório, porém, criamos essa opção pois ela facilita a instalação do projeto, visto que para instalar ou testar ele em um emulador através dos códigos do git-hub seria necessário uma série de passos demorados e complexos, como:
+- Instalação do Android Studio;
+- Instalação do VsCode;
+- Instalação de bibliotecas;
+- Comandos no terminal;
+- Entre outros;
 
-This project is a starting point for a Flutter application.
+App:
 
-A few resources to get you started if this is your first Flutter project:
+Para o app funcionar, o usuário deve ter um sensor de solo devidamente conectado ao ESP32 e este conectado ao computador. No Arduino IDE, deve-se conectar à porta do ESP32 e fazer upload do código presente no seguinte repositório:
+https://github.com/tony-starr-code/C-digo_arduino
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Esse código facilita a leitura e envio dos dados do sensor para o App Tellus.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Outras dúvidas sobre como utilizar nosso projeto, entre em contato com algum integrante do Grupo 13!
+
+Muito obrigado!
+- Jenniauu
